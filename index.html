@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Andrii Shevchuk-Yuhanets — Senior .NET Full-Stack Engineer</title>
-<meta name="description" content="Senior .NET full-stack engineer (C#, Azure, React, Vue) with 10+ years of experience. Creator of DeckyHub and 300,000+ install browser extensions. Based in Greenville, SC. Open to work.">
+<meta name="description" content="Senior .NET full-stack engineer (C#, Azure, React, Vue) in Greenville, SC. Creator of DeckyHub and browser extensions with 300,000+ installs. Open to work.">
 <link rel="canonical" href="https://mazillka.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Andrii Shevchuk-Yuhanets">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="profile">
@@ -35,205 +35,222 @@
     "@type": "Person",
     "name": "Andrii Shevchuk-Yuhanets",
     "url": "https://mazillka.github.io/",
-    "image": "https://mazillka.github.io/og-image.png",
+    "image": "https://github.com/mazillka.png?size=460",
     "jobTitle": "Senior .NET Full-Stack Engineer",
     "description": "Senior .NET full-stack engineer building Azure services, React/Vue front-ends, browser extensions, Steam Deck plugins and Home Assistant add-ons.",
-    "address": {"@type": "PostalAddress", "addressLocality": "Greenville", "addressRegion": "SC", "addressCountry": "US"},
-    "knowsAbout": ["C#", ".NET", "Azure", "React", "Vue", "TypeScript", "PostgreSQL", "Docker", "Kotlin", "Home Assistant"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Greenville",
+      "addressRegion": "SC",
+      "addressCountry": "US"
+    },
+    "knowsAbout": [
+      "C#",
+      ".NET",
+      "Azure",
+      "React",
+      "Vue",
+      "TypeScript",
+      "PostgreSQL",
+      "Docker",
+      "Kotlin",
+      "Home Assistant"
+    ],
     "sameAs": [
       "https://github.com/mazillka",
       "https://www.linkedin.com/in/andrii-shevchuk-yuhanets/",
       "https://mazillka.github.io/resume/"
-    ]
-  }
+    ],
+    "@id": "https://mazillka.github.io/#me"
+  },
+  "url": "https://mazillka.github.io/",
+  "dateModified": "2027-01-02",
+  "hasPart": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "DeckyHub",
+      "url": "https://deckyhub.com/",
+      "description": "Browse, install and update Decky Loader plugins on Steam Deck",
+      "author": {
+        "@id": "https://mazillka.github.io/#me"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "KidoVid",
+      "url": "https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer",
+      "description": "Offline video player for kids with parental controls",
+      "author": {
+        "@id": "https://mazillka.github.io/#me"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "Kids Games",
+      "url": "https://mazillka.github.io/kids-games/",
+      "description": "Free offline browser games for ages 3-8, in Ukrainian",
+      "author": {
+        "@id": "https://mazillka.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "webpack-copy-version-plugin",
+      "url": "https://github.com/mazillka/webpack-copy-version-plugin",
+      "description": "Copies the version from package.json into manifest.json",
+      "author": {
+        "@id": "https://mazillka.github.io/#me"
+      }
+    }
+  ]
 }
 </script>
 
 <style>
-:root{
-  --bg:#f6f7fb;--surface:#fff;--fg:#14171f;--mut:#5b6475;--line:#e3e6ee;
-  --acc:#4f46e5;--acc2:#06b6d4;--chip:#eef0f7;--shadow:0 1px 2px rgba(20,23,31,.05),0 8px 24px rgba(20,23,31,.06);
-}
-@media(prefers-color-scheme:dark){:root{
-  --bg:#0b1020;--surface:#131a2e;--fg:#e8ebf5;--mut:#9aa4bd;--line:#232c47;
-  --acc:#818cf8;--acc2:#22d3ee;--chip:#1b2440;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
-}}
+:root{--bg:#faf8f4;--fg:#1b1a17;--mut:#625e55;--line:#dcd7cc;--acc:#0b6b57;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121311;--fg:#ecebe4;--mut:#a3a298;--line:#2e302b;--acc:#5fd3b3;--card:#1a1c19}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--fg);font:clamp(15px,1.1vw + 12px,17px)/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:clamp(16px,.5vw + 14px,18px)/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(1.25rem,env(safe-area-inset-right)) 0 max(1.25rem,env(safe-area-inset-left))}
 a{color:var(--acc);text-underline-offset:3px}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:2px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:0;background:var(--acc);color:#fff;padding:.5rem 1rem;z-index:10}
-.skip:focus{left:0}
-.wrap{max-width:960px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem}
+h1,h2,.feature h3,.num{font-family:ui-serif,"Iowan Old Style",Palatino,Georgia,serif;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:.25rem clamp(.9rem,3vw,1.5rem);padding-top:1.25rem;font-size:.9rem}
+nav a{color:var(--mut);text-decoration:none;padding:.5rem 0}
+nav a:hover{color:var(--fg);text-decoration:underline}
+header{padding:clamp(3rem,10vw,6rem) 0 0}
+.avatar{width:96px;height:96px;border-radius:50%;border:1px solid var(--line)}
+h1{font-size:clamp(1.3rem,7vw,4.2rem);line-height:1.05;letter-spacing:-.025em;margin:1rem 0 .75rem}
+.role{margin:0;font-size:1.15em}
+.status{margin:.25rem 0 0;color:var(--mut)}
+.status::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;background:#22a565;margin-right:.5em}
+.lead{max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);text-decoration:none;font-weight:600}
+.links a:hover{border-color:var(--acc)}
+.links .primary{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+section{padding-top:clamp(3rem,8vw,5rem)}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:0 0 1.5rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.5rem;margin:0;padding:0;list-style:none}
+.num{display:block;font-size:2.2rem;line-height:1.1;color:var(--acc)}
+.stats li{color:var(--mut);font-size:.95em}
+.feature{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:12px;padding:clamp(1.25rem,4vw,2rem)}
+.feature h3{font-size:1.8rem;margin:0}
+.feature p{max-width:60ch}
+.feature ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:0;margin:0;list-style:none}
+h3.group{font-size:1rem;margin:2.5rem 0 .25rem}
+h3.group small{color:var(--mut);font-weight:400}
+.list{margin:0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);gap:0 1.5rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.list a{font-weight:600;overflow-wrap:anywhere}
+.list span,.list time{color:var(--mut)}
+dl{display:grid;grid-template-columns:10rem 1fr;gap:.5rem 1.5rem;margin:0}
+dt{color:var(--mut)}
+dd{margin:0}
+footer{margin-top:5rem;padding:1.5rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--mut);font-size:.9em}
+@media(max-width:600px){.list li,dl{grid-template-columns:1fr}dd{margin-bottom:.75rem}}
 
-header.hero{padding:clamp(2.5rem,8vw,5rem) 0 2rem;background:
-  radial-gradient(600px 260px at 15% 0,color-mix(in srgb,var(--acc) 22%,transparent),transparent),
-  radial-gradient(500px 240px at 90% 10%,color-mix(in srgb,var(--acc2) 18%,transparent),transparent)}
-.id{display:flex;gap:clamp(1rem,3vw,1.75rem);align-items:center;flex-wrap:wrap}
-.avatar{flex:none;width:clamp(72px,16vw,104px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
-  font-weight:700;font-size:clamp(1.5rem,5vw,2.2rem);color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:var(--shadow)}
-h1{font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.15;margin:0;letter-spacing:-.02em}
-.role{margin:.35rem 0 0;color:var(--mut);font-size:1.05em}
-.status{display:inline-flex;align-items:center;gap:.5rem;margin-top:.75rem;font-size:.9em;color:var(--mut)}
-.status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
-.lead{max-width:62ch;margin:1.5rem 0 0}
-.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;text-decoration:none;font-weight:600;
-  border:1px solid var(--line);background:var(--surface);color:var(--fg);transition:transform .15s,border-color .15s}
-.btn:hover{transform:translateY(-1px);border-color:var(--acc)}
-.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
-
-nav.top{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;gap:1.25rem;overflow-x:auto;scrollbar-width:none}
-nav.top a{padding:.75rem 0;color:var(--mut);text-decoration:none;white-space:nowrap;font-weight:500}
-nav.top a:hover{color:var(--fg)}
-
-section{padding:clamp(2rem,6vw,3.5rem) 0 0;scroll-margin-top:3rem}
-h2{font-size:clamp(1.25rem,3.5vw,1.6rem);margin:0 0 1.25rem;letter-spacing:-.01em}
-h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:1.75rem 0 .75rem}
-h3 small{text-transform:none;letter-spacing:0;font-weight:400}
-
-.stats{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:0;padding:0;list-style:none}
-.stats li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
-.stats b{display:block;font-size:clamp(1.4rem,4vw,1.8rem);line-height:1.2;
-  background:linear-gradient(135deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stats span{color:var(--mut);font-size:.9em}
-
-.grid{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
-.card{display:flex;flex-direction:column;gap:.25rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
-  text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
-.card:hover{transform:translateY(-2px);border-color:var(--acc)}
-.card b{color:var(--acc)}
-.card span{color:var(--mut);font-size:.92em}
-
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
-.chips li{background:var(--chip);border-radius:999px;padding:.3rem .85rem;font-size:.9em}
-.stack p{margin:0 0 .5rem;color:var(--mut);font-size:.85em;text-transform:uppercase;letter-spacing:.06em}
-.stack div{margin-bottom:1rem}
-
-.timeline{list-style:none;margin:0;padding:0 0 0 1.25rem;border-left:2px solid var(--line)}
-.timeline li{position:relative;padding:0 0 1.25rem 1rem}
-.timeline li::before{content:"";position:absolute;left:calc(-1.25rem - 6px);top:.5em;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--bg)}
-.timeline time{display:block;color:var(--mut);font-size:.85em}
-.timeline b{display:block}
-
-footer{margin-top:clamp(2.5rem,7vw,4rem);padding:1.5rem 0 calc(2rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--mut);font-size:.9em}
-footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#numbers">Numbers</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="https://mazillka.github.io/resume/">Resume</a></nav>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="id">
-      <div class="avatar" aria-hidden="true">AS</div>
-      <div>
-        <h1>Andrii Shevchuk-Yuhanets</h1>
-        <p class="role">Senior .NET Full-Stack Engineer · Azure &amp; Cloud · React &amp; Vue</p>
-        <span class="status">Greenville, SC · Open to work</span>
-      </div>
-    </div>
-    <p class="lead">I've spent 10+ years building backend services in C# / .NET and the web front-ends on top of them, from enterprise evidence software at Motorola Solutions to the AI quality-control platform HoneyBrain. Now co-founder &amp; CTO of an early-stage SaaS. After hours I ship things people actually install: browser extensions, Steam Deck plugins, Home Assistant add-ons and Android apps.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://mazillka.github.io/resume/">View resume</a>
-      <a class="btn" href="https://www.linkedin.com/in/andrii-shevchuk-yuhanets/" rel="me">LinkedIn</a>
-      <a class="btn" href="https://github.com/mazillka" rel="me">GitHub</a>
-      <a class="btn" href="https://ko-fi.com/mazillka">Support my work</a>
-    </div>
-  </div>
+<header>
+  <img class="avatar" src="https://github.com/mazillka.png?size=192" width="96" height="96" alt="Andrii Shevchuk-Yuhanets">
+  <h1>Andrii <br><span style="white-space:nowrap">Shevchuk-Yuhanets</span></h1>
+  <p class="role">Senior .NET Full-Stack Engineer · Azure &amp; Cloud · React &amp; Vue</p>
+  <p class="status">Greenville, SC · Open to work</p>
+  <p class="lead">I've spent 10+ years building backend services in C# / .NET and the web front-ends on top of them, from enterprise evidence software at Motorola Solutions to the AI quality-control platform HoneyBrain. Now co-founder &amp; CTO of an early-stage SaaS. After hours I ship things people actually install: browser extensions, Steam Deck plugins, Home Assistant add-ons and Android apps.</p>
+  <ul class="links">
+    <li><a class="primary" href="https://mazillka.github.io/resume/">View resume</a></li>
+    <li><a href="https://www.linkedin.com/in/andrii-shevchuk-yuhanets/" rel="me">LinkedIn</a></li>
+    <li><a href="https://github.com/mazillka" rel="me">GitHub</a></li>
+    <li><a href="https://ko-fi.com/mazillka">Support my work</a></li>
+  </ul>
 </header>
 
-<nav class="top" aria-label="Sections">
-  <div class="wrap">
-    <a href="#highlights">Highlights</a>
-    <a href="#projects">Projects</a>
-    <a href="#stack">Stack</a>
-    <a href="#experience">Experience</a>
-  </div>
-</nav>
-
-<main id="main" class="wrap">
-  <section id="highlights">
-    <h2>Highlights</h2>
-    <ul class="stats">
-      <li><b>300,000+</b><span>installs across Chrome / Opera extensions</span></li>
-      <li><b>30,000+</b><span>DeckyHub downloads, 1000+ plugins</span></li>
-      <li><b>5,000+</b><span>npm downloads, webpack-copy-version-plugin</span></li>
-      <li><b>50,000+</b><span>customers on a billing notification app</span></li>
-      <li><b>3,600+</b><span>vulnerabilities fixed across 26 production apps</span></li>
-      <li><b>7+</b><span>legacy C# apps migrated to modern .NET</span></li>
+<main id="main">
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="feature">
+      <h3>DeckyHub</h3>
+      <p>Browse, install and update 1000+ Decky Loader plugins straight from GitHub, right in Steam Deck Gaming Mode. 30,000+ downloads and 140+ GitHub stars.</p>
+      <ul>
+        <li><a href="https://deckyhub.com/">deckyhub.com</a></li>
+        <li><a href="https://github.com/mazillka/deckyhub-plugin">Plugin</a></li>
+        <li><a href="https://github.com/mazillka/deckyhub-registry">Registry</a></li>
+        <li><a href="https://github.com/mazillka/deckyhub-ext">Browser extension</a></li>
+        <li><a href="https://github.com/mazillka/deckyhub-site">Website source</a></li>
+      </ul>
+    </article>
+    <h3 class="group">Browser extensions <small>· 300,000+ installs combined</small></h3>
+    <ul class="list">
+      <li><a href="https://github.com/mazillka/Menu-For-Google-Services-Ext">Menu for Google Services</a><span>Quick-access menu for jumping between Google services</span></li>
+      <li><a href="https://github.com/mazillka/Threads-Enhancer-Ext">Threads Enhancer</a><span>Open-in-new-tab, copy-link and back-to-top buttons for Threads</span></li>
+      <li><a href="https://github.com/mazillka/Sensory-Accessibility-Ext">Sensory Accessibility</a><span>Sensory accessibility tweaks for any web page</span></li>
+      <li><a href="https://github.com/mazillka/Insta-Save-Ext">Insta Save</a><span>Save photos and videos from Instagram (archived)</span></li>
+    </ul>
+    <h3 class="group">For kids</h3>
+    <ul class="list">
+      <li><a href="https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer">KidoVid</a><span>Free offline video player for Android with parental lock and screen-time limits, on Google Play (<a href="https://github.com/mazillka/KidoVid">source</a>)</span></li>
+      <li><a href="https://mazillka.github.io/kids-games/">Kids Games</a><span>31 free browser games for ages 3–8 in Ukrainian, no ads, works offline</span></li>
+    </ul>
+    <h3 class="group">Home Assistant</h3>
+    <ul class="list">
+      <li><a href="https://github.com/mazillka/ha-homereader-tts-addon">HomeReader TTS</a><span>Free browser-based text-to-speech with natural-sounding voices</span></li>
+      <li><a href="https://github.com/mazillka/ha-download-manager-addon">Download Manager</a><span>Search, track and download media to HA storage</span></li>
+    </ul>
+    <h3 class="group">Developer tooling</h3>
+    <ul class="list">
+      <li><a href="https://github.com/mazillka/webpack-copy-version-plugin">webpack-copy-version-plugin</a><span>Copies the version from package.json into manifest.json. 5,000+ npm downloads</span></li>
+      <li><a href="https://github.com/mazillka/Browser-Extension-Template">Browser Extension Template</a><span>Starter template for Chrome / Opera extensions</span></li>
+      <li><a href="https://github.com/mazillka/Decky-UnhobbleX">Decky UnhobbleX</a><span>Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX)</span></li>
     </ul>
   </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-
-    <h3>Steam Deck <small>· <a href="https://deckyhub.com/">deckyhub.com</a></small></h3>
-    <div class="grid">
-      <a class="card" href="https://github.com/mazillka/deckyhub-plugin"><b>deckyhub-plugin ★</b><span>Browse, install and update 1000+ Decky Loader plugins in Gaming Mode</span></a>
-      <a class="card" href="https://github.com/mazillka/deckyhub-registry"><b>deckyhub-registry</b><span>The curated plugin list behind DeckyHub's Discover page</span></a>
-      <a class="card" href="https://github.com/mazillka/deckyhub-ext"><b>deckyhub-ext</b><span>Browser extension showing DeckyHub security info on GitHub</span></a>
-      <a class="card" href="https://github.com/mazillka/deckyhub-site"><b>deckyhub-site</b><span>Source of deckyhub.com</span></a>
-    </div>
-
-    <h3>Browser extensions <small>· 300,000+ installs combined</small></h3>
-    <div class="grid">
-      <a class="card" href="https://github.com/mazillka/Menu-For-Google-Services-Ext"><b>Menu for Google Services</b><span>Quick-access menu for jumping between Google services</span></a>
-      <a class="card" href="https://github.com/mazillka/Threads-Enhancer-Ext"><b>Threads Enhancer</b><span>Open-in-new-tab, copy-link and back-to-top buttons for Threads</span></a>
-      <a class="card" href="https://github.com/mazillka/Sensory-Accessibility-Ext"><b>Sensory Accessibility</b><span>Sensory accessibility tweaks for any web page</span></a>
-      <a class="card" href="https://github.com/mazillka/Insta-Save-Ext"><b>Insta Save</b><span>Save photos and videos from Instagram (archived)</span></a>
-    </div>
-
-    <h3>Developer tooling</h3>
-    <div class="grid">
-      <a class="card" href="https://github.com/mazillka/webpack-copy-version-plugin"><b>webpack-copy-version-plugin</b><span>Copies the version from package.json into manifest.json</span></a>
-      <a class="card" href="https://github.com/mazillka/Browser-Extension-Template"><b>Browser Extension Template</b><span>Starter template for Chrome / Opera extensions</span></a>
-    </div>
-
-    <h3>Home Assistant</h3>
-    <div class="grid">
-      <a class="card" href="https://github.com/mazillka/ha-homereader-tts-addon"><b>HomeReader TTS</b><span>Free browser-based text-to-speech with natural-sounding voices</span></a>
-      <a class="card" href="https://github.com/mazillka/ha-download-manager-addon"><b>Download Manager</b><span>Search, track and download media to HA storage</span></a>
-    </div>
-
-    <h3>Android</h3>
-    <div class="grid">
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer"><b>KidoVid</b><span>Free offline video player for kids with parental lock and screen-time limits. On Google Play.</span></a>
-      <a class="card" href="https://github.com/mazillka/KidoVid"><b>KidoVid source</b><span>Open source: Kotlin, Compose, Media3</span></a>
-    </div>
-  </section>
-
-  <section id="stack" class="stack">
-    <h2>Stack</h2>
-    <div><p>Backend</p><ul class="chips"><li>C#</li><li>.NET</li><li>Blazor</li><li>Node.js</li><li>Python</li></ul></div>
-    <div><p>Frontend</p><ul class="chips"><li>TypeScript</li><li>React</li><li>Vue</li><li>Angular</li><li>Webpack</li><li>Vite</li></ul></div>
-    <div><p>Cloud &amp; data</p><ul class="chips"><li>Azure</li><li>Docker</li><li>PostgreSQL</li><li>SQL Server</li><li>Redis</li></ul></div>
-    <div><p>Mobile &amp; home</p><ul class="chips"><li>Kotlin</li><li>Android</li><li>Home Assistant</li></ul></div>
+  <section id="numbers">
+    <h2>In numbers</h2>
+    <ul class="stats">
+      <li><b class="num">300,000+</b><span>installs across Chrome / Opera extensions</span></li>
+      <li><b class="num">30,000+</b><span>DeckyHub downloads, 1000+ plugins</span></li>
+      <li><b class="num">5,000+</b><span>npm downloads, webpack-copy-version-plugin</span></li>
+      <li><b class="num">50,000+</b><span>customers on a billing notification app</span></li>
+      <li><b class="num">3,600+</b><span>vulnerabilities fixed across 26 production apps</span></li>
+      <li><b class="num">7+</b><span>legacy C# apps migrated to modern .NET</span></li>
+    </ul>
   </section>
 
   <section id="experience">
     <h2>Experience</h2>
-    <ol class="timeline">
-      <li><time>2026 – now</time><b>Co-Founder &amp; CTO</b>Pre-seed SaaS (.NET, React, Azure, Docker, PostgreSQL)</li>
-      <li><time>2015 – now</time><b>Independent Creator</b>Extensions, Steam Deck, Home Assistant, Android</li>
-      <li><time>2023 – 2025</time><b>Senior .NET Full-Stack Engineer</b>Orange Bees → Kopis (HoneyBrain AI, Comporium, ElderKey)</li>
-      <li><time>2021 – 2022</time><b>Technical Team Lead</b>Motorola Solutions via SoftServe</li>
-      <li><time>2016 – 2021</time><b>.NET Full-Stack Engineer</b>SoftServe (GAF, Comensura)</li>
-      <li><time>2015 – 2016</time><b>Lecturer of C / C++</b>STEP IT Academy</li>
-      <li><time>2006 – 2015</time><b>Community developer</b>Lineage II Java server emulators &amp; client modifications</li>
+    <ol class="list">
+      <li><time>2026 – now</time><span><b style="color:var(--fg)">Co-Founder &amp; CTO</b><br>Pre-seed SaaS (.NET, React, Azure, Docker, PostgreSQL)</span></li>
+      <li><time>2015 – now</time><span><b style="color:var(--fg)">Independent Creator</b><br>Extensions, Steam Deck, Home Assistant, Android</span></li>
+      <li><time>2023 – 2025</time><span><b style="color:var(--fg)">Senior .NET Full-Stack Engineer</b><br>Orange Bees → Kopis (HoneyBrain AI, Comporium, ElderKey)</span></li>
+      <li><time>2021 – 2022</time><span><b style="color:var(--fg)">Technical Team Lead</b><br>Motorola Solutions via SoftServe</span></li>
+      <li><time>2016 – 2021</time><span><b style="color:var(--fg)">.NET Full-Stack Engineer</b><br>SoftServe (GAF, Comensura)</span></li>
+      <li><time>2015 – 2016</time><span><b style="color:var(--fg)">Lecturer of C / C++</b><br>STEP IT Academy</span></li>
+      <li><time>2006 – 2015</time><span><b style="color:var(--fg)">Community developer</b><br>Lineage II Java server emulators &amp; client modifications</span></li>
     </ol>
+  </section>
+
+  <section id="stack">
+    <h2>Stack</h2>
+    <dl>
+      <dt>Backend</dt><dd>C#, .NET, Blazor, Node.js, Python</dd>
+      <dt>Frontend</dt><dd>TypeScript, React, Vue, Angular, Webpack, Vite</dd>
+      <dt>Cloud &amp; data</dt><dd>Azure, Docker, PostgreSQL, SQL Server, Redis</dd>
+      <dt>Mobile &amp; home</dt><dd>Kotlin, Android, Home Assistant</dd>
+    </dl>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© Andrii Shevchuk-Yuhanets</span>
-    <span><a href="https://mazillka.github.io/resume/">Full resume</a></span>
-  </div>
-</footer>
+<footer>© Andrii Shevchuk-Yuhanets · <a href="https://mazillka.github.io/resume/">Full resume</a></footer>
+</div>
 </body>
 </html>

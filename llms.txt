@@ -1,0 +1,36 @@
+# Andrii Shevchuk-Yuhanets
+
+> Senior .NET full-stack engineer (C#, Azure, React, Vue) in Greenville, SC. Creator of DeckyHub and browser extensions with 300,000+ installs. Open to work.
+
+I've spent 10+ years building backend services in C# / .NET and the web front-ends on top of them, from enterprise evidence software at Motorola Solutions to the AI quality-control platform HoneyBrain. Now co-founder & CTO of an early-stage SaaS. After hours I ship things people actually install: browser extensions, Steam Deck plugins, Home Assistant add-ons and Android apps.
+
+## Projects
+
+- [DeckyHub](https://deckyhub.com/): browse, install and update 1000+ Steam Deck plugins; 30,000+ downloads
+- [Menu for Google Services](https://github.com/mazillka/Menu-For-Google-Services-Ext): Quick-access menu for jumping between Google services
+- [Threads Enhancer](https://github.com/mazillka/Threads-Enhancer-Ext): Open-in-new-tab, copy-link and back-to-top buttons for Threads
+- [Sensory Accessibility](https://github.com/mazillka/Sensory-Accessibility-Ext): Sensory accessibility tweaks for any web page
+- [Insta Save](https://github.com/mazillka/Insta-Save-Ext): Save photos and videos from Instagram (archived)
+- [KidoVid](https://play.google.com/store/apps/details?id=com.kidovid.offlinevideoplayer): Free offline video player for Android with parental lock and screen-time limits, on Google Play (source)
+- [Kids Games](https://mazillka.github.io/kids-games/): 31 free browser games for ages 3–8 in Ukrainian, no ads, works offline
+- [HomeReader TTS](https://github.com/mazillka/ha-homereader-tts-addon): Free browser-based text-to-speech with natural-sounding voices
+- [Download Manager](https://github.com/mazillka/ha-download-manager-addon): Search, track and download media to HA storage
+- [webpack-copy-version-plugin](https://github.com/mazillka/webpack-copy-version-plugin): Copies the version from package.json into manifest.json. 5,000+ npm downloads
+- [Browser Extension Template](https://github.com/mazillka/Browser-Extension-Template): Starter template for Chrome / Opera extensions
+- [Decky UnhobbleX](https://github.com/mazillka/Decky-UnhobbleX): Experimental, unofficial Decky plugin for UnhobbleX (multithreaded CPU PhysX)
+
+## Experience
+
+- 2026 – now: Co-Founder & CTO, Pre-seed SaaS (.NET, React, Azure, Docker, PostgreSQL)
+- 2015 – now: Independent Creator, Extensions, Steam Deck, Home Assistant, Android
+- 2023 – 2025: Senior .NET Full-Stack Engineer, Orange Bees → Kopis (HoneyBrain AI, Comporium, ElderKey)
+- 2021 – 2022: Technical Team Lead, Motorola Solutions via SoftServe
+- 2016 – 2021: .NET Full-Stack Engineer, SoftServe (GAF, Comensura)
+- 2015 – 2016: Lecturer of C / C++, STEP IT Academy
+- 2006 – 2015: Community developer, Lineage II Java server emulators & client modifications
+
+## Links
+
+- [Resume](https://mazillka.github.io/resume/)
+- [GitHub](https://github.com/mazillka)
+- [LinkedIn](https://www.linkedin.com/in/andrii-shevchuk-yuhanets/)
